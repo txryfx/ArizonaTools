@@ -1,7 +1,7 @@
 {
 	"rodina_mobile": {
-		"status": false,
-		"info": "-"
+		"status": true,
+		"info": "Проблемы на стороне API Arizona Tools"
 	},
 	"docoth": {
 		"status": true,
